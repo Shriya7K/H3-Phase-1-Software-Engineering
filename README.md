@@ -228,12 +228,19 @@ erDiagram
     }
 ```
 
+## Demo Videos
+
+| Sprint | Deliverable | Video Link |
+|---|---|---|
+| **Sprint 1** | Core Portal Walkthrough (Auth, Profiles, Search, Applications, Aptitude Tests, Dashboard, User Management) | [Watch / Download Sprint 1 Video](docs/videos/sprint1_video.mp4) |
+| **Sprint 2** | Test Administration (`FR-14`), Question Bank, RBAC, Reliability & Recovery CLI + Pytest Verification | [Watch / Download Sprint 2 Video](docs/videos/sprint2_video.mp4) |
+
 ## Sprint 1 Backlog Status: Closed
 
 All Sprint 1 / Iteration 1 user stories, functional modules, and test suites have been implemented, merged, and verified.
 
 - **Web Application**: [`placement-portal/`](placement-portal/) (Flask + SQLite)
-- **Test Suite**: 91 unit and integration tests passing (`python -m pytest tests -v`)
+- **Test Suite**: 110 Sprint 1 unit, integration, and performance tests passing (`python -m pytest tests -v`)
 - **Key Deliverables Completed**:
   - **Task #6**: User Registration & PBKDF2 Password Hashing (`FR-01`, `SR-02`, `SR-05`, `TC-01`)
   - **Task #7**: User Authentication (Login/Logout & Session Guard) (`FR-02`, `TC-02`)
@@ -243,5 +250,16 @@ All Sprint 1 / Iteration 1 user stories, functional modules, and test suites hav
   - **Task #15**: Application Submission & Application Status Tracking (`FR-07`, `FR-08`, `FR-16`, `TC-05`, `TC-06`)
   - **Task #16**: Practice Aptitude Tests Listing (`FR-09`)
   - **Task #18**: Interactive Aptitude Testing, Automated Scoring & Scorecard Review (`FR-09`, `FR-10`, `TC-07`)
+  - **Task #21**: Dual Student & Admin Analytics Dashboard (`FR-12`, `TC-08`)
+  - **Task #25**: Admin User Directory, Role Management & Security Audit Trail (`FR-15`, `SR-06`, `TC-14`)
   - **Task #30**: Query Optimization, Indexing & Performance Benchmarks (`NFR-01`, `NFR-06`, `TC-09`)
+
+## Sprint 2 & Sprint 3 Status: Closed & Frozen
+
+Sprint 2 development activities and Sprint 3 quality hardening, test reports, and documentation are finalized (`135 / 135` tests passing).
+
+- **Sprint 2 Features Completed**:
+  - **Task #27**: Administrator Aptitude Test & Question Bank Management (`FR-14`) — create/edit/toggle tests, configure MCQs & answer keys, enforce student answer concealment (`SR-01`) and RBAC (`SR-03`).
+  - **Task #33**: Reliability, Database Integrity & Recovery (`NFR-04`, `NFR-09`) — atomic SQLite transactions, foreign-key enforcement, safe error handling (`500.html`), and CLI integrity/backup/restore commands (`check-integrity`, `backup-db`, `restore-db`).
+- **Sprint 3 Deliverables Completed**: Updated Test Cases (`TC-01`–`TC-33`), Unit Test Report, System Validation Report, Code Coverage Report (`91%`), and Branch Coverage Report (`75%`) in [`docs/`](docs/).
 
